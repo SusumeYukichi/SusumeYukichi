@@ -18,3 +18,6 @@
 - 5.用語のデータベース管理
 - 6.タスクの把握・追加
 - 7.Noteのアクセス状況分析
+
+## Link
+- [製作記録（Note）](https://note.com/yukichi_susume)
